@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#100909">
+  <title>MYTHICAL CRAFT | Loja Oficial</title>
+  <style>
+    :root {
+      --bg: #0b0809;
+      --panel: #171012;
+      --panel2: #211417;
+      --red: #c51f2b;
+      --red2: #ff3947;
+      --text: #f7eeee;
+      --muted: #bba9aa;
+      --gold: #d7ad70;
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0; color: var(--text); background:
+        radial-gradient(ellipse at 50% -15%, rgba(157, 20, 34, .28), transparent 55%),
+        linear-gradient(180deg, #10090b, var(--bg) 55%);
+      font-family: Georgia, "Times New Roman", serif;
+    }
+    a { color: inherit; text-decoration: none; }
+    .wrap { width: min(1100px, 92%); margin: auto; }
+    header {
+      border-bottom: 1px solid rgba(215,173,112,.22);
+      background: rgba(10,7,8,.88); position: sticky; top: 0; z-index: 5;
+      backdrop-filter: blur(10px);
+    }
+    .nav { min-height: 70px; display:flex; align-items:center; justify-content:space-between; gap:16px; }
+    .brand { font-weight: bold; letter-spacing: 2px; font-size: 18px; }
+    .brand span { color: var(--red2); }
+    nav { display:flex; gap:22px; color:var(--muted); font: 14px Arial,sans-serif; }
+    nav a:hover { color: white; }
+    .hero { text-align:center; padding: 86px 0 70px; position:relative; overflow:hidden; }
+    .rune { color:var(--gold); letter-spacing:7px; font: 12px Arial,sans-serif; text-transform:uppercase; }
+    h1 { font-size: clamp(38px, 8vw, 76px); line-height:1; margin:18px 0 12px; letter-spacing:3px; text-shadow:0 0 28px rgba(255,40,55,.3); }
+    h1 span { color:var(--red2); }
+    .subtitle { color:var(--gold); letter-spacing:5px; font-size:clamp(12px,2vw,16px); }
+    .intro { color:var(--muted); font:15px/1.7 Arial,sans-serif; max-width:570px; margin:22px auto 30px; }
+    .btn {
+      display:inline-block; border:1px solid var(--red2); color:white; padding:14px 24px;
+      background:linear-gradient(135deg,#9f1521,#5d0e17); font:bold 13px Arial,sans-serif;
+      letter-spacing:1px; cursor:pointer; transition:.2s;
+    }
+    .btn:hover { transform:translateY(-2px); box-shadow:0 8px 28px rgba(197,31,43,.25); }
+    .divider { height:1px; background:linear-gradient(90deg,transparent,var(--gold),transparent); opacity:.5; }
+    section { padding:58px 0; }
+    .section-head { text-align:center; margin-bottom:30px; }
+    .section-head small { color:var(--red2); letter-spacing:3px; font:11px Arial,sans-serif; }
+    h2 { font-size:clamp(27px,5vw,38px); margin:10px 0; }
+    .section-head p { color:var(--muted); font:14px Arial,sans-serif; }
+    .products { display:grid; grid-template-columns:repeat(3,1fr); gap:18px; }
+    .card {
+      background:linear-gradient(160deg,rgba(42,22,25,.96),rgba(17,12,13,.98));
+      border:1px solid rgba(215,173,112,.22); padding:22px; text-align:center;
+      position:relative; overflow:hidden;
+    }
+    .card:before { content:""; position:absolute; inset:0 0 auto; height:3px; background:linear-gradient(90deg,transparent,var(--red2),transparent); }
+    .sigil { width:76px; height:76px; margin:8px auto 18px; display:grid; place-items:center;
+      border:1px solid rgba(215,173,112,.45); border-radius:50%; color:var(--gold);
+      font-size:34px; background:radial-gradient(circle,rgba(197,31,43,.22),transparent 70%); }
+    .card h3 { font-size:23px; margin:8px 0; }
+    .card p { min-height:42px; color:var(--muted); font:13px/1.5 Arial,sans-serif; }
+    .price { color:var(--gold); font-size:22px; margin:18px 0; }
+    .card .btn { width:100%; padding:12px; }
+    .how { display:grid; grid-template-columns:repeat(3,1fr); gap:16px; }
+    .step { background:var(--panel); border:1px solid rgba(215,173,112,.15); padding:20px; }
+    .step b { color:var(--red2); font:12px Arial,sans-serif; letter-spacing:2px; }
+    .step h3 { margin:10px 0; }
+    .step p { color:var(--muted); font:13px/1.6 Arial,sans-serif; margin-bottom:0; }
+    .notice { border:1px solid rgba(197,31,43,.45); background:rgba(197,31,43,.08); padding:18px; color:var(--muted); font:13px/1.6 Arial,sans-serif; }
+    footer { border-top:1px solid rgba(215,173,112,.2); padding:26px 0; color:var(--muted); font:12px Arial,sans-serif; text-align:center; }
+    @media(max-width:760px) {
+      .products,.how { grid-template-columns:1fr; }
+      nav { gap:12px; font-size:12px; }
+      .nav { min-height:62px; }
+      .hero { padding:65px 0 55px; }
+    }
+    @media(max-width:390px) { .brand { font-size:14px; } nav { gap:8px; } }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="wrap nav">
+      <a class="brand" href="#">MYTHICAL <span>CRAFT</span></a>
+      <nav><a href="#kits">Kits</a><a href="#como-comprar">Como comprar</a></nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero wrap">
+      <div class="rune">⚔ O reino aguarda por você ⚔</div>
+      <h1>MYTHICAL <span>CRAFT</span></h1>
+      <div class="subtitle">SEMI ANARQUIA</div>
+      <p class="intro">Prepare seu equipamento, escolha seu caminho e conquiste seu lugar no reino. A loja oficial do servidor Mythical Craft.</p>
+      <a class="btn" href="#kits">EXPLORAR KITS</a>
+    </section>
+
+    <div class="divider"></div>
+
+    <section class="wrap" id="kits">
+      <div class="section-head">
+        <small>ARSENAL DO REINO</small>
+        <h2>Escolha seu kit</h2>
+        <p>Os kits e valores serão definidos pelo dono do servidor.</p>
+      </div>
+      <div class="products">
+        <article class="card">
+          <div class="sigil">⚔</div>
+          <h3>Kit Guerreiro</h3>
+          <p>Um conjunto para quem está começando sua jornada.</p>
+          <div class="price">Preço a definir</div>
+          <button class="btn" type="button" onclick="alert('Em breve: configure aqui o link de compra do Kit Guerreiro.')">EM BREVE</button>
+        </article>
+        <article class="card">
+          <div class="sigil">♜</div>
+          <h3>Kit Cavaleiro</h3>
+          <p>Equipamentos para aventureiros que buscam mais poder.</p>
+          <div class="price">Preço a definir</div>
+          <button class="btn" type="button" onclick="alert('Em breve: configure aqui o link de compra do Kit Cavaleiro.')">EM BREVE</button>
+        </article>
+        <article class="card">
+          <div class="sigil">🐉</div>
+          <h3>Kit Dragão</h3>
+          <p>Um kit lendário para deixar sua marca no reino.</p>
+          <div class="price">Preço a definir</div>
+          <button class="btn" type="button" onclick="alert('Em breve: configure aqui o link de compra do Kit Dragão.')">EM BREVE</button>
+        </article>
+      </div>
+    </section>
+
+    <div class="divider"></div>
+
+    <section class="wrap" id="como-comprar">
+      <div class="section-head">
+        <small>GUIA DO AVENTUREIRO</small>
+        <h2>Como comprar</h2>
+        <p>Um processo simples e seguro para receber seu benefício.</p>
+      </div>
+      <div class="how">
+        <div class="step"><b>PASSO 01</b><h3>Escolha seu kit</h3><p>Confira os benefícios e escolha o pacote desejado.</p></div>
+        <div class="step"><b>PASSO 02</b><h3>Faça o pagamento</h3><p>O método de pagamento oficial será informado aqui quando configurado.</p></div>
+        <div class="step"><b>PASSO 03</b><h3>Receba no servidor</h3><p>Siga as instruções de entrega publicadas pela equipe do Mythical Craft.</p></div>
+      </div>
+      <p class="notice" style="margin-top:22px"><strong>AVISO:</strong> Esta é a primeira versão visual da loja. Os botões de compra ainda não processam pagamentos. Antes de publicar para vendas, configure os produtos reais, os preços, o método de pagamento e as regras de entrega do servidor.</p>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap">© MYTHICAL CRAFT — SEMI ANARQUIA · Loja não afiliada à Mojang ou Microsoft.</div>
+  </footer>
+</body>
+</html>
